@@ -60,8 +60,8 @@ feni-flood-extent/
 
 ## Authors
 
-Ashik Abdullah Chowdhury · Md. Raihan Meajee · Md. Mahdi Islam · Md. Moktader Moula, University of Chittagong, Bangladesh.
+Ashik Abdullah Chowdhury, University of Chittagong, Bangladesh.
 
 ## License
 
-All rights reserved. © 2026 Ashik Abdullah Chowdhury, Md. Raihan Meajee, Md. Mahdi Islam and Md. Moktader Moula. No permission is granted to use, copy, modify or distribute any part of this repository without written permission. See [LICENSE](LICENSE).
+All rights reserved. © 2026 Ashik Abdullah Chowdhury. No permission is granted to use, copy, modify or distribute any part of this repository without written permission. See [LICENSE](LICENSE).
